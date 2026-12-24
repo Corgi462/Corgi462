@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi everyone, I'm Corgi462
 
-<!--
-**Corgi462/Corgi462** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Freelance developer · Python & Flask
 
-Here are some ideas to get you started:
+I'm a freelance developer. Powered by coffee and curiosity. Writing from Chicago, USA.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## A few things about me
+
+- 📍 Based in Chicago, USA
+- 🌱 Learning Ukrainian and Hindi
+- 🎯 Interested in side projects and CLI design
+- 💬 Ask me about CSS
+
+## Away from the keyboard
+
+- Big on open source
+- Weekends are for side projects and long walks
+
+## Daily drivers
+
+- C, C#, Julia, Rust, PHP, Python & FastAPI, Bash
